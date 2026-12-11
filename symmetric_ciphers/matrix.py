@@ -4,7 +4,7 @@ def bytes2matrix(text):
 
 def matrix2bytes(matrix):
     """ Converts a 4x4 matrix into a 16-byte array.  """
-    ????
+    return bytes(value for row in matrix for value in row)
 
 matrix = [
     [99, 114, 121, 112],
@@ -12,5 +12,3 @@ matrix = [
     [110, 109, 97, 116],
     [114, 105, 120, 125],
 ]
-
-print(matrix2bytes(matrix))
